@@ -1,0 +1,48 @@
+/* Use the same photographic link treatment as the rest of the home menu. */
+#sconces {
+  background-image: url(img/gallery/sconce/Sconce-Mid-Century.jpeg);
+  background-position: center 42%;
+}
+
+/* Leave room for the signup and Instagram link on shorter screens. */
+.home main {
+  flex: 1 0 auto;
+  padding-top: 2vh;
+}
+.home #sm {
+  flex: 0 0 auto;
+  min-height: 3rem;
+}
+#newsletter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: .75rem;
+  padding: 3vh 5% 1vh;
+  color: #222426;
+}
+#newsletter h2 {
+  font-size: 1.5rem;
+  font-weight: inherit;
+  border-bottom: 5px solid #D97941;
+  border-bottom-right-radius: 5px;
+}
+#newsletter p {
+  text-wrap: balance;
+}
+#newsletter a {
+  min-width: 120px;
+  padding: .45em 1em;
+  border-radius: 5px;
+  background: #222426;
+  color: white;
+}
+#newsletter a:hover {
+  background: #A6A6A6;
+  color: #222426;
+}
+@media (prefers-contrast: more), (forced-colors: active) {
+  #sconces { background-image: none; }
+  #newsletter a { border: 1px solid ButtonText; }
+}

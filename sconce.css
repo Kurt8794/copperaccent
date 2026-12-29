@@ -1,0 +1,139 @@
+/* Keep the Gallery thumbnails and Buy page information panel. */
+#wall-sconces span { border-bottom: 8px solid #D97941; }
+#day-night span { border-bottom: 8px solid #19402E; }
+#gallery-main .main:first-child { margin-top: max(10vh, 78px); }
+#gallery-main .main { padding-inline: 5%; }
+.sconce-jumps { display: flex; flex-wrap: wrap; justify-content: center; gap: .5em 1.5em; }
+.sconce-jumps a, .sconce-info a, .sconce-info summary { text-decoration: underline; }
+.thumbnail {
+  margin-inline: auto;
+  width: min(100%, 1680px);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.thumbnail-box .photo { display: block; width: 90%; align-self: center; }
+.thumbnail-box .photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+}
+.thumbnail-box .contact-btn { margin-top: auto; }
+#buy-else {
+  font-size: 1.25rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+#buy-else h2 { line-height: 1.2; text-wrap: balance; }
+.sconce-info { width: min(100%, 46rem); margin-inline: auto; }
+.sconce-info > p, .sconce-info summary { text-wrap: balance; }
+.sconce-info video { display: block; margin: 2em auto 0; width: 100%; height: auto; }
+.sconce-info h2 { margin-top: 1.5em; }
+.sconce-info:first-child h2 { margin-top: 0; }
+.sconce-info details { padding-block: .5em; }
+.sconce-info details p { text-align: left; }
+#buy-contact .contact-link {
+  width: auto;
+  min-width: min(120px, 100%);
+  max-width: 100%;
+  padding: .35em 1em;
+  font-weight: bold;
+}
+#buy-contact .contact-link:hover { color: #222426; }
+@media (max-width: 1079px) {
+  .thumbnail { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 579px) {
+  .thumbnail { grid-template-columns: minmax(0, 500px); }
+}
+
+/* Full-size slideshow. Only the photo and controls intercept backdrop clicks. */
+html:has(#sconce-viewer[open]) { overflow: hidden; }
+.photo[aria-haspopup="dialog"] { -webkit-tap-highlight-color: transparent; }
+#sconce-viewer:not([open]) { display: none; }
+#sconce-viewer::backdrop { background: #0e0e0e; }
+#sconce-viewer[open] {
+  --edge: clamp(14px, 2.5vmin, 32px);
+  position: fixed;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) 48px;
+  grid-template-rows: minmax(0, 1fr) auto;
+  grid-template-areas: "prev photo next" ". caption .";
+  place-items: center;
+  gap: var(--edge);
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  padding: max(var(--edge), env(safe-area-inset-top)) max(var(--edge), env(safe-area-inset-right))
+           max(var(--edge), env(safe-area-inset-bottom)) max(var(--edge), env(safe-area-inset-left));
+  margin: 0;
+  border: 0;
+  overflow: hidden;
+  overscroll-behavior: contain;
+  color: white;
+  background: #0e0e0e;
+}
+#sconce-viewer img {
+  grid-area: photo;
+  max-width: 100%;
+  max-height: 100%;
+  touch-action: pan-y pinch-zoom;
+}
+#sconce-viewer button {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid rgb(255 255 255 / 36%);
+  border-radius: 50%;
+  color: inherit;
+  background: rgb(255 255 255 / 10%);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+#sconce-viewer button:hover { background: rgb(255 255 255 / 24%); }
+#sconce-viewer button:active { background: rgb(255 255 255 / 32%); }
+#sconce-viewer svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.viewer-close {
+  position: absolute;
+  top: max(var(--edge), env(safe-area-inset-top));
+  right: max(var(--edge), env(safe-area-inset-right));
+}
+.viewer-prev { grid-area: prev; }
+.viewer-next { grid-area: next; }
+#sconce-caption {
+  grid-area: caption;
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
+#sconce-caption span {
+  display: block;
+  font-size: .9375rem;
+  font-variant-numeric: tabular-nums;
+  margin-top: .25rem;
+  color: #d0d0d0;
+}
+@media (max-width: 640px) and (orientation: portrait) {
+  #sconce-viewer[open] {
+    grid-template-areas: "photo photo photo" "prev caption next";
+    padding-top: calc(62px + max(var(--edge), env(safe-area-inset-top)));
+  }
+  #sconce-caption { font-size: 1.0625rem; }
+}
+@media (forced-colors: active), (prefers-contrast: more) {
+  #sconce-viewer button { border-color: currentColor; }
+}

@@ -1,31 +1,123 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!--  created with Free Online Sitemap Generator www.xml-sitemaps.com  -->
-<url>
-<loc>https://copperaccent.com/</loc>
-<lastmod>2023-02-10T02:00:46+00:00</lastmod>
-<priority>1.00</priority>
-</url>
-<url>
-<loc>https://copperaccent.com/buy.html</loc>
-<lastmod>2023-02-10T02:00:44+00:00</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.80</priority>
-</url>
-<url>
-<loc>https://copperaccent.com/about.html</loc>
-<lastmod>2023-02-10T02:00:44+00:00</lastmod>
-<priority>0.80</priority>
-</url>
-<url>
-<loc>https://copperaccent.com/gallery.html</loc>
-<lastmod>2023-02-10T02:00:45+00:00</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.80</priority>
-</url>
-
-<url>
-<loc>https://copperaccent.com/index.html</loc>
-<lastmod>2023-02-10T02:00:46+00:00</lastmod>
-<priority>0.64</priority>
-</url>
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://copperaccent.com/</loc>
+  </url>
+  <url>
+    <loc>https://copperaccent.com/about.html</loc>
+    <image:image>
+      <image:loc>https://copperaccent.com/Kurt.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/about/fire-on-copper.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://copperaccent.com/gallery.html</loc>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/pueblo/pueblo-large.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/pueblo/pueblo-small.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/nature/Fish_lillypads.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/nature/three-quails-cactus.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/nature/Yucca_Roadrunner.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/nature/Curved-vine.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/nature/cottonwood.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/nature/tree.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/nature/grape.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/nature/grapevinelarge.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/nature/tree.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/nature/roadrunner-cactus.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/nature/quail-tree.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/nature/roadrunner.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/nature/quail-roadrunner-cactus.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/mirror/coatrack-posed.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/mirror/coatrack-close-up.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/mirror/barnwood-copper.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/mirror/CopperFrame-Vine.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/sconce/Sconce-Mid-Century.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/sconce/Abstract.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/sconce/Sconce-Pinwheel.jpeg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://copperaccent.com/sconce.html</loc>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/Sconce/Custom%20Copper%20%26%20Fused%20Glass%20Sconce%20Shade%20-Eyes.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/Sconce/Custom%20Copper%20%26%20Fused%20Glass%20Sconce%20Shade%20-%20Zia.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/Sconce/Custom%20Copper%20%26%20Fused%20Glass%20Sconce%20Shade-Wavy%20Glass.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/Sconce/Custom%20Copper%20%26%20Fused%20Glass%20Sconce%20Shade%20-%20Garden.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/gallery/sconce/Abstract.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/Sconce/Custom%20Copper%20%26%20Fused%20Glass%20Sconce%20Shade%20-%20Abstract.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/Sconce/Custom%20Copper%20%26%20Fused%20Glass%20Sconce%20Shade%20-Pinwheel.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://copperaccent.com/img/Sconce/Custom%20Copper%20%26%20Fused%20Glass%20Sconce%20Shade%20-Pinwheel-Night.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://copperaccent.com/buy.html</loc>
+  </url>
+  <url>
+    <loc>https://copperaccent.com/contact.html</loc>
+  </url>
+  <url>
+    <loc>https://copperaccent.com/focus.html</loc>
+  </url>
+  <url>
+    <loc>https://copperaccent.com/newsletter.html</loc>
+  </url>
 </urlset>

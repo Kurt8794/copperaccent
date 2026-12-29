@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2XT0P8P007"></script>
 <script>
@@ -8,12 +9,8 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
-  gtag('config', 'G-2XT0P8P007'); 
+  gtag('config', 'G-2XT0P8P007');
 </script>
-
-
-
-
 
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -23,7 +20,6 @@
   gtag('config', 'UA-177430157-1');
 </script>
 
-  <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -34,9 +30,6 @@
   <script src="script.js" defer></script>
 
   <title>Copper Accent | Newsletter</title>
-  
-  
-</head>
 
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -45,76 +38,63 @@
 
   gtag('config', 'G-FKGWZZLT3M');
 </script>
+  <link rel="stylesheet" href="accessibility.css">
+  <link rel="canonical" href="https://copperaccent.com/newsletter.html">
+  <meta name="description" content="Sign up for the Copper Accent newsletter.">
+</head>
 <body>
-
-  <div id="preloader">
-    <div id="header-logo"><img src="LOGO/ca.svg"></div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="preloader" aria-hidden="true" hidden>
+    <div id="header-logo"><img src="LOGO/ca.svg" alt=""></div>
   </div>
-
-  <div id="burger-pop">
-    <ul>
-      <a href="index.html"><li>HOME</li></a>
-      <a href="contact.html" target="_blank"><li>CONTACT</li></a>
-      <a href="gallery.html"><li>GALLERY</li></a>
-      <a href="buy.html"><li>BUY</li></a>
-	  <a href="about.html"><li>ABOUT</li></a>
-    </ul>
-    <div class="burger-sm">
-      <a href="index.html"><img id="circle-logo" src="LOGO/ca.svg" alt="Copper Accent's Logo"></a>
-      <a href="https://www.instagram.com/copperaccent/" target="_blank"><img class="instagram" src="img/svg/instagram.svg" alt="Copper Accent's Instagram"></a>
-      <a href="https://nextdoor.com/pages/copperaccent-llc-rio-rancho-nm/" target="_blank"><img class="nextdoor" src="img/svg/nextdoor.svg" alt="Copper Accent's Nextdoor"></a>
-    </div>
-  </div>
-
   <header>
     <div class="corner-logo">
-      <a href="index.html"><img src="LOGO/THE-LOGO.svg" alt="Copper Accent's Pueblo Logo"></a>
+      <a href="index.html"><img src="LOGO/THE-LOGO.svg" alt="Copper Accent home"></a>
     </div>
-    <div class="header">
-      <span>about</span>
-    </div>
-    <div class="nav-desktop">
+    <h1 class="header"><span>newsletter</span></h1>
+    <nav class="nav-desktop" aria-label="Main">
       <ul>
-        <a href="index.html"><li>HOME</li></a>
-        <a href="about.html"><li>ABOUT</li></a>
-        <a href="gallery.html"><li class="top" id="gallery">GALLERY</li></a>
-        <a href="buy.html"><li>BUY</li></a>
-		<a href="contact.html" target="_blank"><li>CONTACT</li></a>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="buy.html">BUY</a></li>
+        <li><a href="contact.html" target="_blank" rel="noopener" aria-label="CONTACT (opens in a new tab)">CONTACT</a></li>
+        <li><a href="sconce.html">SCONCES</a></li>
       </ul>
-    </div>
-    <div class="menu-btn" onclick="showBurger()">
-      <div class="menu-btn__burger"></div>
-    </div>
+    </nav>
+    <button type="button" class="menu-btn" aria-label="Main menu" aria-controls="burger-pop" aria-expanded="false">
+      <span class="menu-btn__burger" aria-hidden="true"></span>
+    </button>
   </header>
-
-  <div class="heading">
-    <img src="LOGO/THE-LOGO-TEXT.svg" alt="Copper Accent Logo">
-    
-  </div>
-
-  <H3> Taking You to the Newsletter Signup Form Now</H3>
-
-<meta http-equiv="refresh" content="1;URL= http://eepurl.com/i5qaOA">
- 
- 
-
+  <nav id="burger-pop" aria-label="Mobile" hidden>
+    <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="contact.html" target="_blank" rel="noopener" aria-label="CONTACT (opens in a new tab)">CONTACT</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="buy.html">BUY</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="sconce.html">SCONCES</a></li>
+    </ul>
+    <div class="burger-sm">
+      <a href="index.html"><img id="circle-logo" src="LOGO/ca.svg" alt="Copper Accent home"></a>
+      <a href="https://www.instagram.com/copperaccent/" target="_blank" rel="noopener" aria-label="Copper Accent on Instagram (opens in a new tab)"><img class="instagram" src="img/svg/instagram.svg" alt="Copper Accent on Instagram"></a>
+      <a href="https://nextdoor.com/pages/copperaccent-llc-rio-rancho-nm/" target="_blank" rel="noopener" aria-label="Copper Accent on Nextdoor (opens in a new tab)"><img class="nextdoor" src="img/svg/nextdoor.svg" alt="Copper Accent on Nextdoor"></a>
+    </div>
+  </nav>
+  <main id="main" tabindex="-1">
+    <div class="heading">
+      <img src="LOGO/THE-LOGO-TEXT.svg" alt="Copper Accent">
+    </div>
+    <p class="signup"><a href="https://eepurl.com/i5qaOA">Open the Newsletter Signup Form</a></p>
+  </main>
   <footer>
-    <div class="left">
-      <img src="LOGO/ca-grey.svg" alt="Copper Accent Logo">
-    </div>
+    <div class="left"><img src="LOGO/ca-grey.svg" alt=""></div>
     <div class="middle">
-      <span>COPPER ACCENT LLC &copy</span>
-      <span>2&#54;2-&#57;1&#52;-&#54;158</span>
+      <span>COPPER ACCENT LLC &copy;</span>
+      <a href="tel:+12629146158">2&#54;2&#8209;&#57;1&#52;&#8209;&#54;158</a>
     </div>
-    <div class="right">
-      <a href="https://www.instagram.com/copperaccent/" target="_blank"><img class="instagram" src="img/svg/instagram.svg" alt="Copper Accent's Instagram"></a>
-     
-    </div>
-
-    <div class="wuerx">
-      <img src="img/svg/wuerx.svg" alt="">
-    </div>
+    <div class="right"><a href="https://www.instagram.com/copperaccent/" target="_blank" rel="noopener" aria-label="Copper Accent on Instagram (opens in a new tab)"><img class="instagram" src="img/svg/instagram.svg" alt="Copper Accent on Instagram"></a></div>
+    <div class="wuerx"><img src="img/svg/wuerx.svg" alt=""></div>
   </footer>
-  
 </body>
 </html>

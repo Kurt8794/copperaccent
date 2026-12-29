@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2XT0P8P007"></script>
 <script>
@@ -11,7 +12,6 @@
   gtag('config', 'G-2XT0P8P007');
 </script>
 
-  <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -19,40 +19,38 @@
   <link rel="stylesheet" href="https://use.typekit.net/ifd5acr.css">
 
   <title>Copper Accent | Contact</title>
-  
-  
- 
-
+  <link rel="stylesheet" href="accessibility.css">
+  <link rel="canonical" href="https://copperaccent.com/contact.html">
+  <meta name="description" content="Contact Copper Accent about a piece of copper art, a custom design or local pickup in New Mexico.">
 </head>
-
-
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <main id="main" tabindex="-1">
+    <h1 class="visually-hidden" id="contact-title">Contact Copper Accent</h1>
+    <div id="logo">
+      <a href="index.html"><img src="LOGO/ca.svg" alt="Copper Accent home"></a>
+    </div>
 
-  <div id="logo">
-    <a href="index.html"><img src="LOGO/ca.svg" alt="Copper Accent's Logo"></a>
-  </div>
-  
-  <form class="formcontainer" action="https://formsubmit.co/sales&#64;copperaccent.com" method="POST">
-    
-    <div class="row">
-      <div class="input-group">
-        <input type="text" name="Name" id="name" required>
-        <label for="name"><i class="fa-regular fa-user"></i> Name</label>
+    <form aria-labelledby="contact-title" class="formcontainer" action="https://formsubmit.co/sales&#64;copperaccent.com" method="POST">
+
+      <div class="row">
+        <div class="input-group">
+          <input type="text" name="Name" id="name" autocomplete="name" placeholder=" " required>
+          <label for="name"><i aria-hidden="true" class="fa-regular fa-user"></i> Name</label>
+        </div>
+        <div class="input-group">
+          <input type="email" name="Contact Email" id="email" autocomplete="email" placeholder=" " required>
+          <label for="email"><i aria-hidden="true" class="fa-regular fa-envelope"></i> Email</label>
+        </div>
       </div>
       <div class="input-group">
-        <input type="email" name="Contact Email" id="email" required>
-        <label for="email"><i class="fa-regular fa-envelope"></i> Email</label>
+        <textarea id="message" name="Body" rows="8" placeholder=" " required></textarea>
+        <label for="message"><i aria-hidden="true" class="fa-regular fa-comments"></i> Message</label>
+        <button type="submit">Send Message<i aria-hidden="true" class="fa-solid fa-paper-plane"></i></button>
+        <input type="hidden" name="_subject" value="New email!">
       </div>
-    </div>
-    <div class="input-group">
-      <textarea id="message" name="Body" rows="8" required></textarea>
-      <label for="message"><i class="fa-regular fa-comments"></i> Message</label>
-      <button type="submit">Send Message<i class="fa-solid fa-paper-plane"></i></button>
-      <input type="hidden" name="_subject" value="New email!">
-    </div>
-  
-  </form>
 
-  
-  </body>
-  </html>
+    </form>
+  </main>
+</body>
+</html>
