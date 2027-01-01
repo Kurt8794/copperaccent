@@ -138,4 +138,28 @@ html:has(#sconce-viewer[open]) { overflow: hidden; }
   #sconce-viewer button { border-color: currentColor; }
 }
 
+.sconce-features-container {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+}
 
+.sconce-features-container ul {
+    list-style-type: disc;
+    padding-left: 22px;
+    margin: 0;
+}
+
+.sconce-features-container li {
+    padding-left: 5px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.sconce-features-container {
+    all: initial;
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+}
